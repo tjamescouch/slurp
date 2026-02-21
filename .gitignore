@@ -1,7 +1,6 @@
 # Sensitive directories - NEVER commit
 .claude/
 .ssh/
-.owl/
 .agentchat/
 .env
 .env.*
