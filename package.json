@@ -1,6 +1,6 @@
 {
   "name": "@tjamescouch/slurp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Self-extracting shell archives for AI agents",
   "main": "slurp.js",
   "bin": {
