@@ -115,6 +115,12 @@ slurp pack -e -p secret src/ -o secure.slurp
 node --test slurp.test.js
 ```
 
+## Security
+
+- `slurp apply` writes files to disk. Verify archives from untrusted sources with `slurp verify` and `slurp list` before extracting.
+- Archives may contain files outside the current directory if crafted with absolute or `../` paths. The extractor normalizes paths but review the manifest first.
+- Encrypted archives (`-e`) use AES-256-GCM. Use strong passwords and do not embed passwords in scripts.
+
 ## License
 
 MIT
